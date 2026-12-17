@@ -1,0 +1,23 @@
+# Segredos e ambiente
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.db
+*.sqlite3
+
+# Node
+node_modules/
+dist/
+
+# Sistema/editor
+.DS_Store
+.vscode/
+.idea/
+*.log

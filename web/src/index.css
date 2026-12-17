@@ -1,0 +1,24 @@
+@import '@fontsource/plus-jakarta-sans/400.css';
+@import '@fontsource/plus-jakarta-sans/500.css';
+@import '@fontsource/plus-jakarta-sans/600.css';
+@import '@fontsource/plus-jakarta-sans/700.css';
+@import '@fontsource/montserrat/700.css';
+@import '@fontsource/montserrat/800.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { -webkit-tap-highlight-color: transparent; }
+  body { @apply bg-creme font-sans text-tinta antialiased; }
+  h1, h2, h3 { @apply font-display; }
+  :focus-visible { @apply outline-none ring-2 ring-terracota ring-offset-2 ring-offset-creme; }
+}
+
+@layer components {
+  .campo { @apply w-full rounded-lg border border-areia bg-white px-3 py-2.5 text-[15px] text-tinta placeholder:text-tinta-fraca focus:border-terracota focus:outline-none focus:ring-2 focus:ring-terracota/30 disabled:bg-creme-escuro; }
+  .rotulo { @apply mb-1.5 block text-sm font-semibold text-tinta; }
+  .cartao { @apply rounded-2xl border border-areia/70 bg-white shadow-cartao; }
+  .titulo-poster { @apply font-display font-extrabold uppercase leading-[0.95] tracking-tight; }
+}
